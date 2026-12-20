@@ -4,10 +4,10 @@ import "./DownloadSVG.scss";
 
 
 function DownloadSVG(props: {
-    fileName: string, formats?: string[], nodeRef: React.RefObject<SVGSVGElement>
+    fileName: string, formats?: string[], nodeRef: SVGSVGElement
 }) {
     async function download(format: string): Promise<void> {
-        const $svgElement = props.nodeRef.current;
+        const $svgElement = props.nodeRef;
         if (!$svgElement) {
             throw new Error(`No SVG element found.`);
         }
