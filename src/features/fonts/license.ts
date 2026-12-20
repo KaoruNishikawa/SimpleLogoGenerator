@@ -1,7 +1,7 @@
 import opentype from 'opentype.js'
 
 
-async function getLicense(fontFile: Blob): Promise<string | null> {
+async function getLicense(fontFile: Blob): Promise<string> {
     const buffer = await fontFile.arrayBuffer();
     const font = await opentype.parse(buffer);
     console.info(`Using '${font.getEnglishName("fullName")}'`);
