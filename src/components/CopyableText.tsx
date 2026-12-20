@@ -1,9 +1,9 @@
-import React from "react";
+import React, { type ReactNode } from "react";
 
 import "./CopyableText.scss";
 
 
-function CopyableText(props: { text: string }): JSX.Element {
+function CopyableText(props: { text: string }): ReactNode {
     const [copied, setCopied] = React.useState<boolean>(false);
 
     const doubleBoxPath = (

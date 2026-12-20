@@ -1,11 +1,11 @@
-import React from "react";
+import React, { type ReactNode } from "react";
 
 import { Dimension } from "../../types";
 
 
 function LogoDimension(
     props: { size: Dimension, setSize: (size: Dimension) => void }
-): JSX.Element {
+): ReactNode {
     function handleChangeX(e: React.ChangeEvent<HTMLInputElement>) {
         const newX = parseInt(e.target.value);
         props.setSize({ ...props.size, x: newX });

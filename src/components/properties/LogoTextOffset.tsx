@@ -1,8 +1,9 @@
+import type { ReactNode } from "react";
 import { Dimension } from "../../types";
 
 function LogoTextOffset(
     props: { offset: Dimension, setOffset: (offset: Dimension) => void }
-): JSX.Element {
+): ReactNode {
     function handleChangeX(e: React.ChangeEvent<HTMLInputElement>) {
         const newX = parseInt(e.target.value);
         props.setOffset({ ...props.offset, x: newX });

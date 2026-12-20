@@ -1,9 +1,9 @@
-import React from "react";
+import React, { type ReactNode } from "react";
 
 
 function LogoText(
     props: { text: string, setText: (text: string) => void }
-): JSX.Element {
+): ReactNode {
     function handleChange(e: React.ChangeEvent<HTMLInputElement>) {
         props.setText(e.target.value);
     }

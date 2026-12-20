@@ -1,4 +1,4 @@
-import React from "react";
+import React, { type ReactNode } from "react";
 
 import { Gradient } from "../../types";
 import AngleInput from "../AngleInput";
@@ -7,7 +7,7 @@ import RangeInput from "../RangeInput";
 
 function ColorGradient(
     props: { color: Gradient, setColor: (color: Gradient) => void }
-): JSX.Element {
+): ReactNode {
     function handleChangeColor1(e: React.ChangeEvent<HTMLInputElement>): void {
         props.setColor({ ...props.color, color1: e.target.value });
     }

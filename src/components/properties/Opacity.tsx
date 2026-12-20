@@ -1,11 +1,11 @@
-import React from "react";
+import React, { type ReactNode } from "react";
 
 import RangeInput from "../RangeInput";
 
 
 function Opacity(
     props: { opacity: number, setOpacity: (opacity: number) => void }
-): JSX.Element {
+): ReactNode {
     function handleChangeOpacity(e: React.ChangeEvent<HTMLInputElement>) {
         const newOpacity = parseInt(e.target.value);
         props.setOpacity(newOpacity);
