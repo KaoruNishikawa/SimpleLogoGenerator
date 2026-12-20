@@ -13,7 +13,7 @@
 // OR IN CONNECTION WITH THE USE OR PERFORMANCE OF THIS SOFTWARE.
 
 
-import React from "react";
+import React, { type ReactNode } from "react";
 
 import "./AngleInput.scss";
 
@@ -132,7 +132,7 @@ class Body {
 function AngleInput(props:
     { value: number, setValue: (value: number) => void }
     & Omit<React.InputHTMLAttributes<HTMLInputElement>, "type" | "value">
-): JSX.Element {
+): ReactNode {
     const { value, setValue, ...attrs } = props;
 
     const body = new Body(value, setValue);

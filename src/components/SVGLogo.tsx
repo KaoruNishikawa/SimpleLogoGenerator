@@ -37,7 +37,7 @@ function SVGLogo(props: {
     property: LogoProperty,
     fontURL: string | null,
     setFontURL: (url: string | null) => void
-    svgElementRef: React.RefObject<SVGSVGElement>
+    svgElementRef: React.RefObject<SVGSVGElement | null>
 }) {
     const { property } = props;
 

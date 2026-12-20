@@ -1,4 +1,4 @@
-import React from "react";
+import React, { type ReactNode } from "react";
 
 import { Font } from "../../types";
 import { fontList } from "../../features/fonts";
@@ -6,7 +6,7 @@ import { fontList } from "../../features/fonts";
 
 function LogoFont(
     props: { font: Font, setFont: (font: Font) => void }
-): JSX.Element {
+): ReactNode {
     const initVariants = fontList.find(f => f.family === props.font.family)?.variants || [];
     const [variant, setVariant] = React.useState<string[]>(initVariants);
     const [disabled, setDisabled] = React.useState<boolean>(initVariants.length <= 1);

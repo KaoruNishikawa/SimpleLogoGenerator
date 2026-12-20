@@ -39,11 +39,11 @@ function Preview(props: { property: LogoProperty }) {
                     svgElementRef={svgElement}
                 />
             </div>
-            <DownloadSVG
+            {svgElement.current && <DownloadSVG
                 fileName={props.property.text}
                 formats={supportedFileFormats}
-                nodeRef={svgElement}
-            />
+                nodeRef={svgElement.current}
+            />}
             <div id="messages">
                 <span>
                     {

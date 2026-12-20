@@ -1,12 +1,12 @@
 import opentype from 'opentype.js'
 
 
-async function getLicense(fontFile: Blob): Promise<string | null> {
+async function getLicense(fontFile: Blob): Promise<string> {
     const buffer = await fontFile.arrayBuffer();
     const font = await opentype.parse(buffer);
-    console.info(`Using '${font.tables.name.fullName.en}'`);
-    const license = font.tables.license || font.tables.name.licenseURL;
-    return license ? license.en : null;
+    console.info(`Using '${font.getEnglishName("fullName")}'`);
+    const license = font.getEnglishName("license") || font.getEnglishName("licenseURL");
+    return license;
 }
 
 const licensesWhichAllowModification: Array<string> = [
